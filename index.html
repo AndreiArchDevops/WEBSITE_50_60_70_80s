@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cultura Retro 1950s-1980s</title>
+  <meta name="description" content="Explora moda, musica e hitos historicos de las decadas de 1950 a 1980 en una experiencia web retro interactiva.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Inter:wght@400;600;700;800&family=Monoton&family=Pacifico&family=Space+Mono:wght@400;700&family=Tilt+Neon&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-era="50s">
+  <header class="site-header">
+    <nav class="topbar" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Inicio Cultura Retro">
+        <span class="brand-mark">45</span>
+        <span>Cultura Retro</span>
+      </a>
+      <div class="timeline-nav" role="tablist" aria-label="Filtrar por decada">
+        <button class="era-btn is-active" type="button" data-era="50s" role="tab" aria-selected="true">50s</button>
+        <button class="era-btn" type="button" data-era="60s" role="tab" aria-selected="false">60s</button>
+        <button class="era-btn" type="button" data-era="70s" role="tab" aria-selected="false">70s</button>
+        <button class="era-btn" type="button" data-era="80s" role="tab" aria-selected="false">80s</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="grid-floor"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow" id="era-kicker">Pastel diner / rock and roll</p>
+        <h1 id="hero-title">1950s</h1>
+        <p id="era-summary">Jukeboxes, autos cromados, faldas amplias y el nacimiento de una cultura juvenil amplificada por radio, television y rock and roll.</p>
+      </div>
+    </section>
+
+    <section class="controls-band" aria-label="Controles de contenido">
+      <div class="filter-group" role="tablist" aria-label="Filtrar por categoria">
+        <button class="category-btn is-active" type="button" data-category="all" aria-selected="true">Todo</button>
+        <button class="category-btn" type="button" data-category="fashion" aria-selected="false">Moda</button>
+        <button class="category-btn" type="button" data-category="music" aria-selected="false">Musica</button>
+        <button class="category-btn" type="button" data-category="history" aria-selected="false">Historia</button>
+      </div>
+
+      <article class="player" aria-label="Widget musical interactivo">
+        <div class="player-visual" id="player-visual" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div>
+          <p class="player-label">Sonido de fondo</p>
+          <strong id="track-title">Jukebox Twist</strong>
+        </div>
+        <button class="play-btn" id="play-btn" type="button" aria-pressed="false" aria-label="Activar o pausar animacion del reproductor">
+          <span class="play-icon"></span>
+        </button>
+      </article>
+    </section>
+
+    <section class="content-shell" aria-labelledby="section-title">
+      <div class="section-heading">
+        <p class="eyebrow">Galeria interactiva</p>
+        <h2 id="section-title">Explora la decada</h2>
+      </div>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar detalle">×</button>
+      <img id="modal-image" src="" alt="">
+      <div class="modal-copy">
+        <p class="eyebrow" id="modal-category"></p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
